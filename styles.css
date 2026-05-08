@@ -41,6 +41,12 @@ body {
   text-decoration: none;
 }
 
+.navbar__brand img {
+  height: 45px;
+  width: auto;
+  display: block;
+}
+
 .hero {
   height: 90vh;
   background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("imagenes/hero.jpg") center/cover no-repeat;
@@ -227,7 +233,7 @@ footer {
   color: #ccc;
 }
 
-/* Local */
+/* LOCAL / GALERÍA */
 .local {
   padding: 3rem 5%;
   text-align: center;
@@ -429,7 +435,6 @@ footer {
     background-position: 0% 50%;
   }
 }
-
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;
