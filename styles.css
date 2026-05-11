@@ -441,5 +441,19 @@ footer {
     transition: none !important;
   }
 }
+.form-control {
+  background-color: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+}
+.form-control::placeholder {
+  color: #ccc;
+}
+.form-control:focus {
+  background-color: transparent;
+  color: #fff;
+  box-shadow: none;
+  border-color: #ccc;
+}
 
 /*# sourceMappingURL=styles.css.map */

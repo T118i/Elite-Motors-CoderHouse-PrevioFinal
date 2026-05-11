@@ -22,7 +22,7 @@ body {
 }
 
 
-// NAVBAR
+// NAVBARgit add .
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -533,5 +533,23 @@ footer {
   * {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+//Diseño del buscador (fondo transparente y botón)
+.form-control {
+  background-color: transparent;
+  border: 1px solid $blanco;
+  color: $blanco;
+
+  &::placeholder {
+    color: $gris-claro;
+  }
+
+  &:focus {
+    background-color: transparent;
+    color: $blanco;
+    box-shadow: none;
+    border-color: $gris-claro;
   }
 }
